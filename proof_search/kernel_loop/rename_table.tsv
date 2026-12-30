@@ -1,0 +1,4 @@
+# pattern<TAB>replacement<TAB>source in Mathlib. Pure renames only: same statement, same argument order.
+(?<![\w.])le_or_lt\b	le_or_gt	Mathlib/Order/Defs/LinearOrder.lean:99 `le_or_gt (a b) : a ≤ b ∨ b < a` (= old le_or_lt); root le_or_lt is gone
+(?<![\w.])tsum_le_tsum\b	Summable.tsum_le_tsum	Mathlib/Topology/Algebra/InfiniteSum/Order.lean:133 to_additive of Multipliable.tprod_le_tprod (h) (hf) (hg); root tsum_le_tsum is gone (only protected ENNReal.tsum_le_tsum)
+([∑∏])\s*([^,∈\n]+?)\s+in\s+	\1 \2 ∈ 	big-operator binder `∑ x in s` removed; `∑ x ∈ s`

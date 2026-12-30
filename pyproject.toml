@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proof-search"
+version = "0.1.0"
+description = "Lean 4 proof search for local language models: a strict check, a benchmark builder, and a loop with controls"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = ["psutil>=5.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["proof_search", "proof_search.dvp_vendored", "proof_search.kernel_loop"]
+
+[tool.setuptools.package-data]
+"proof_search" = ["*.sh"]
+"proof_search.dvp_vendored" = ["LICENSE"]
+"proof_search.kernel_loop" = ["*.sh", "*.tsv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

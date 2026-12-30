@@ -1,0 +1,5 @@
+proof-search
+Copyright 2026 Brody (LocalField)
+
+proof_search/dvp_vendored/prompts.py and schemas.py are from daVinci-prover (https://github.com/GAIR-NLP/daVinci-prover),
+under the MIT license in proof_search/dvp_vendored/LICENSE.
