@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "proof-search: Lean 4 proof search for local language models, with a strict check and a benchmark builder"
 type: software
 version: 0.1.0
+date-released: 2026-12-30
 license: Apache-2.0
 repository-code: "https://github.com/LocalField/proof-search"
 authors:
