@@ -1,5 +1,7 @@
 # proof-search
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819274.svg)](https://doi.org/10.5281/zenodo.25819274)
+
 Proof search in Lean 4 for language models small enough to run on your own computer. A model proposes, Lean decides, and
 nothing the model says is taken on trust.
 
@@ -125,3 +127,6 @@ To try your own prover, write a function `propose(state, n)` that returns a list
 
 Apache-2.0. `proof_search/dvp_vendored/` holds the prompts and tool descriptions of daVinci-Prover, under the MIT license; see
 [NOTICE](NOTICE). [PROVENANCE.md](PROVENANCE.md) says how the project was made.
+
+To cite it: [CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25819274](https://doi.org/10.5281/zenodo.25819274) (all versions) or
+[10.5281/zenodo.25819275](https://doi.org/10.5281/zenodo.25819275) (v0.1.0).

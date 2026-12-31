@@ -4,6 +4,14 @@ title: "proof-search: Lean 4 proof search for local language models, with a stri
 type: software
 version: 0.1.0
 date-released: 2026-12-30
+doi: 10.5281/zenodo.25819274
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25819274
+    description: "All versions (resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.25819275
+    description: "Version 0.1.0"
 license: Apache-2.0
 repository-code: "https://github.com/LocalField/proof-search"
 authors:
